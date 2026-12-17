@@ -1,0 +1,13 @@
+city,operator,technology,Samples,Mean_DL_Mbps,Median_DL_Mbps,Bad_Tests,Bad_Test_Pct,P10
+Dammam,Operator A,4G,50,56.3,45.14,5,10.0,20.8
+Dammam,Operator A,5G,50,299.74,256.12,2,4.0,116.19
+Dammam,Operator B,4G,50,39.49,33.21,7,14.0,17.06
+Dammam,Operator B,5G,50,296.06,262.15,3,6.0,138.72
+Jeddah,Operator A,4G,50,47.36,40.42,9,18.0,18.02
+Jeddah,Operator A,5G,50,306.7,280.82,0,0.0,138.52
+Jeddah,Operator B,4G,50,47.17,40.64,9,18.0,15.87
+Jeddah,Operator B,5G,50,301.78,227.28,2,4.0,120.56
+Riyadh,Operator A,4G,50,40.83,34.76,9,18.0,16.96
+Riyadh,Operator A,5G,50,286.18,257.08,2,4.0,148.86
+Riyadh,Operator B,4G,50,45.45,40.11,3,6.0,24.22
+Riyadh,Operator B,5G,50,331.0,269.35,2,4.0,150.53
