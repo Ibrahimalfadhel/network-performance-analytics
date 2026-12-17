@@ -52,6 +52,6 @@ plt.tight_layout()
 ax = worst_groups["Bad_Test_Pct"].plot(kind="barh", color=colors)
 ax.invert_yaxis()#Places the highest priority at the top
 ax.bar_label(ax.containers[0], fmt="%.1f%%", padding=3)#Displays the percentage beside each bar
+plt.savefig("optimization_priorities.png", dpi=300, bbox_inches="tight")
 plt.show()
-plt.savefig("optimization_priorities.png", dpi=300, bbox_inches="tight")#Export the KPI summary
 summary.reset_index().to_csv("kpi_summary.csv", index=False)
